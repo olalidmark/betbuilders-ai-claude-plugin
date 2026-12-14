@@ -19,13 +19,13 @@ The plugin connects Claude to the BetBuilders AI MCP server at `https://www.betb
 
 ## What's included
 
-- **MCP server** (`.mcp.json`): the remote BetBuilders AI server over HTTPS. No sign-in and no API key.
+- **Server connection:** the remote BetBuilders AI server over HTTPS. No sign-in needed.
 - **Tools** (served by the MCP server, all read-only): `find_matches`, `get_match_prediction`, `get_match_analysis`, `get_team_stats`, `simulate_match`, `combination_probability`, `get_league_table`, `search`, `fetch`.
 - **Skills:** `match-preview` writes a data-driven preview of one match; `team-form-report` explains how a team is performing and whether its results match its underlying numbers.
 
 ## What the plugin sends and where
 
-The plugin runs no local code. Claude calls one remote server, `https://www.betbuilders.ai/mcp`, operated by Football Analytics Sweden AB. Each call sends only the tool arguments: sport, league, team names, match id, date, language and any what-if choices such as a missing player. It does not send your name, email, account details or the rest of the conversation. Every tool only reads data; nothing is created, changed or sent elsewhere. Links in the answers point to betbuilders.ai and carry campaign tags (utm) so we can count visits from Claude.
+The plugin runs no local code. Claude calls one remote server, `https://www.betbuilders.ai/mcp`, operated by Football Analytics Sweden AB. Each call sends only the tool arguments: sport, league, team names, match id, date, language and any what-if choices such as a missing player. It does not send who you are or the rest of the conversation. Every tool only reads data; nothing is created, changed or sent elsewhere. Links in the answers point to betbuilders.ai and carry campaign tags (utm) so we can count visits from Claude.
 
 BetBuilders AI is an analysis service. Probabilities are model estimates, not guarantees. The plugin shows no bookmaker odds and cannot place bets.
 

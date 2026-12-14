@@ -15,7 +15,7 @@ Build a short, well-sourced preview of one match with the BetBuilders AI tools.
    - form and xG trend for each team, with the numbers
    - two or three key players or matchups
    - the most likely scores and the expected total goals
-   - the betbuilders.ai link from the tool result for the full analysis
+   - where to read the full analysis, as given in the tool result
 5. Describe probabilities as model estimates, not certainties. Don't recommend stakes or bets.
 
 If the user asks a what-if question ("without their top scorer"), call `simulate_match` with the change and compare the scenario with the baseline instead of guessing.

@@ -11,6 +11,6 @@ Explain a team's season with numbers from the BetBuilders AI tools.
 2. **Check over- or under-performance.** Compare points with expected points (`points_minus_expected`) and goals with xG. A large positive gap suggests results above the underlying numbers; a large negative gap the opposite.
 3. **Read the trend.** Use the xG form curve and its trend direction (rising, falling or stable) over the last matches, and the last-five form (listed oldest first).
 4. **Place it in the league.** Use the league ranks for xG, xGA and xGD. Call `get_league_table` if the user wants the full table.
-5. **Write the report** in the user's language: a one-line verdict, the numbers behind it, key players, the next match, and the betbuilders.ai team page link from the tool result.
+5. **Write the report** in the user's language: a one-line verdict, the numbers behind it, key players, the next match, and where to read more about the team, as given in the tool result.
 
 Present all numbers as model and data estimates. Don't recommend bets.
